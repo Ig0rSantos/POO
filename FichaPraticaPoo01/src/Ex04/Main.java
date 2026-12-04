@@ -7,8 +7,11 @@ public class Main {
         Circulo circulo1=new Circulo("Verde", 30);
         Circulo circulo2=new Circulo("Amarelo", 10);
 
+
         System.out.println("==========PERIMETRO MAIOR==============");
 
+
+        //TODO: REVER ESTE EXERCICIO
 
         if (circulo1.calcularPerimetro() > circulo2.calcularPerimetro()) {
 
@@ -23,6 +26,9 @@ public class Main {
             System.out.println("Perimetro: " + circulo2.calcularPerimetro());
 
         }
+
+        System.out.println("COR DO CIRCULO 1");
+        System.out.println(circulo1.getCor());
 
     }
 }

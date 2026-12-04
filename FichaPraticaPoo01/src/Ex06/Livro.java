@@ -6,12 +6,12 @@ public class Livro {
     private  String autor;
     private String categoria;
     private int numeroPaginas;
-    private String ISBN;
+    private String isbn; // é tipo um codigo de barras de um livro
 
     // construtor
 
     public Livro(String ISBN, int numeroPaginas, String categoria, String autor, String titulo) {
-        this.ISBN = ISBN;
+        this.isbn = ISBN;
         this.numeroPaginas = numeroPaginas;
         this.categoria = categoria;
         this.autor = autor;
@@ -30,11 +30,11 @@ public class Livro {
     }
 
     public String getISBN() {
-        return ISBN;
+        return isbn;
     }
 
     public void setISBN(String ISBN) {
-        this.ISBN = ISBN;
+        this.isbn = ISBN;
     }
 
     public int getNumeroPaginas() {
@@ -61,14 +61,19 @@ public class Livro {
         this.autor = autor;
     }
 
-    public void exibirDetalhes (){
+    public void exibirDetalhe (){
         System.out.println("\nPara o livro temos os seguintes detalhes: " );
         System.out.println("\nAutor: " + this.autor);
         System.out.println("Titulo do livro" + this.titulo);
         System.out.println("Categoria do livro: " + this.categoria);
         System.out.println("Numeros de paginas: " + this.numeroPaginas);
-        System.out.println("ISBN: " + this.ISBN);
+        System.out.println("ISBN: " + this.isbn);
+    }
 
-
+    public void exibirDetalhes(){
+        System.out.println("\n======================================================");
+        System.out.println(this.titulo+" | "+this.autor+" | "+this.categoria);
+        System.out.println("Num. Páginas: "+this.numeroPaginas + " | ISBN: "+this.isbn);
+        System.out.println("======================================================");
     }
 }

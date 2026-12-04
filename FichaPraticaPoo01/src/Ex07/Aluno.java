@@ -12,7 +12,7 @@ public class Aluno {
     // construtor
 
 
-    public Aluno(String nome, int idade, String email, String curso, int media) {
+    public Aluno(String nome, int idade, String email, String curso, double media) {
         this.nome = nome;
         this.idade = idade;
         this.email = email;
@@ -63,6 +63,8 @@ public class Aluno {
         this.media = media;
     }
 
+
+
     // metodos normais
     public void atributos(){
 
@@ -74,17 +76,24 @@ public class Aluno {
         System.out.println(this.media);
     }
 
-    public void mediaCurso() {
-        if (this.media > 9.5) {
-            System.out.println("Aprovado");
+    public boolean mediaCurso() {
+        if (this.media >= 9.5) {
+            return true;
         } else {
-            System.out.println("Reprovado");
+            return false;
         }
     }
 
-    public int felizAniversario() {
+    public void felizAniversario() {
         this.idade++;
-        return this.idade;
     }
+
+    public void exibirDetalhes(){
+        System.out.println("\n====================================================================");
+        System.out.println("O aluno " + this.nome+" com "+this.idade+" anos e o email "+this.email);
+        System.out.println(" no curso de  "+this.curso + " obteve uma media de : "+this.media );
+        System.out.println("=======================================================================");
+    }
+
 
 }

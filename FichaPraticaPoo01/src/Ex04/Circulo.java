@@ -8,9 +8,9 @@ public class Circulo {
 
 
     // 2- construtor
-    public Circulo(String cor, int raio) {
+    public Circulo(String cor, double raio) {
 
-        this.cor = cor;
+        this.cor = cor; // aceder a variavel de instancia
         this.raio = raio;
 
     }
@@ -21,9 +21,11 @@ public class Circulo {
             return cor;
         }
 
-        public void setCor(String cor) {
-            this.cor = cor;
-        }
+        public void setCor(String corNova) {
+            this.cor = corNova;
+        } // set NÂO retorna nada
+
+
 
         public double getRaio() {
             return raio;
@@ -41,8 +43,7 @@ public class Circulo {
     }
 
     public double calcularPerimetro(){
-        double perimetro= 2*3.14*(this.raio);
-        return perimetro;
+        return 2*3.14* this.raio;
     }
 
 
